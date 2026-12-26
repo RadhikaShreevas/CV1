@@ -1,2 +1,2 @@
-# CV1
+# CV
 Resume
